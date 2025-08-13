@@ -1,0 +1,11 @@
+first we will start with the header:
+that have the youtube home search microphone ....etc.
+we will split the header with three parts middle and left and right 
+
+now after we created the header with html we have to make it with the css
+to make the look like the youtube exactly 
+
+
+now after we finish work on the  header section we will go with the 
+left container that hold the menu of home downloaded saved..etc
+
